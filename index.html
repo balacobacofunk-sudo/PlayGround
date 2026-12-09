@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Patrulha 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="topbar">
+      <div class="brand"><span class="badge">PMP</span><div><b>PATRULHA</b><small>ROTA 911</small></div></div>
+      <div class="mission"><small>MISSÃO</small><b id="missionText">PERSEGUIÇÃO EM CURSO</b></div>
+      <div class="scorebox"><small>PONTOS</small><b id="score">0000</b></div>
+    </div>
+    <div class="speed"><span id="speed">0</span><small>KM/H</small></div>
+    <div class="wanted" id="wanted"></div>
+    <div class="damage"><small>INTEGRIDADE</small><div class="track"><i id="damageBar"></i></div></div>
+  </div>
+
+  <div id="screen" class="screen">
+    <div class="police-light"></div>
+    <div class="panel">
+      <div class="seal">911</div>
+      <p class="eyebrow">DEPARTAMENTO DE POLÍCIA</p>
+      <h1>PATRULHA<br><em>URBANA</em></h1>
+      <p class="intro">Entre no carro de polícia, persiga os ladrões, evite o trânsito e leve-os à captura.</p>
+      <button id="startBtn">INICIAR PATRULHA <span>›</span></button>
+      <div class="controls"><b>WASD</b> dirigir &nbsp; <b>ESPAÇO</b> nitro &nbsp; <b>R</b> reiniciar</div>
+    </div>
+  </div>
+
+  <div id="mobile" class="mobile hidden">
+    <div class="steer">
+      <button data-key="ArrowLeft">‹</button>
+      <button data-key="ArrowRight">›</button>
+    </div>
+    <button class="nitro" data-key=" ">N2O</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
